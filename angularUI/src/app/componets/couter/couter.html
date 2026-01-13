@@ -1,0 +1,14 @@
+
+<div class="main">
+<div class="counterHead">
+    <h1>Couter</h1>
+</div>
+<div class="ipbox">
+    <input type="text" [(ngModel)]="value" placeholder="Enter the value">
+    <p>Your value:{{value}}</p>
+</div>
+<div class="btns">
+    <button (click)="Previous()" [disabled]="value===0" >previous</button>
+    <button (click)="Next()">Next</button>
+</div>
+

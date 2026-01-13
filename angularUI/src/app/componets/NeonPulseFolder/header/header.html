@@ -1,0 +1,25 @@
+<header class="header">
+  
+  <div class="headerMain">
+    <div class="headerLeft">
+      <span class="material-icons" id="OfflineBolt">offline_bolt</span>
+        <span class="logoText">NeonPulse</span>
+    </div>
+    <div class="hameburger" (click)="toggleMenu()">
+      <span class="material-icons" *ngIf="!isOpen"> menu</span>
+      <span class="material-icons" *ngIf="isOpen"> close</span>
+    </div>
+    <div class="headerMiddle" [class.active]="isOpen">
+        <span class="Features">Features</span>
+        <span class="Features">Pricing</span>
+        <span class="Features">About</span>
+    </div>
+    <div class="headerRight" [class.active]="isOpen">
+        <span routerLink="/neon/loginpage">Login</span>
+        <button class="getStarted">Get Started</button>
+    </div>
+    
+  </div>
+  
+
+</header>

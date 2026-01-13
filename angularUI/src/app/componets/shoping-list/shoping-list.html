@@ -1,0 +1,9 @@
+<h2>Shopping List (Parent)</h2>
+
+<p *ngIf="messageFromChild">{{ messageFromChild }}</p>
+
+<app-product
+  *ngFor="let item of products"
+  [product]="item"
+  (requestDelete)="handleDelete($event)">
+</app-product>

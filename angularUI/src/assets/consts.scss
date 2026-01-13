@@ -1,0 +1,37 @@
+:root {
+    --bg-color: #fff;
+    --text-color: #000;
+    --footertext:#000;
+    --white:#f5f1f1;
+    --card-color: #ffffff;
+    --btnbg-color: #46EC13;
+    --border-radious: 80px;
+     --background:rgb(18, 16, 16);
+     --top-card: #f3f6fb;
+     --headcolor: rgba(0, 0, 0, 0.16) 0px 10px 36px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px;
+            //   --background:linear-gradient(135deg, rgba(60, 209, 6, 0.15) 0%, rgba(168,85,247,0.15) 100%);               
+
+}
+
+@media(prefers-color-scheme: dark) {
+    :root {
+             --headcolor: rgba(188, 185, 185, 0.16) 0px 10px 36px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px;
+ 
+
+        --bg-color: #000;
+        --text-color: #fff;
+        --footertext:#fff;
+        --white:#000;
+        --top-card:#0c0a0a;
+         --card-color:linear-gradient(180deg,
+                        #1e231e 0%,
+                        #232c22 100%);
+         --background:linear-gradient(135deg, rgba(60, 209, 6, 0.15) 0%, rgba(168,85,247,0.15) 100%);               
+    }
+}
+
+body {
+    margin: 0;
+    background-color: var(--bg-color);
+    padding: 4px;
+}

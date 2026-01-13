@@ -1,0 +1,211 @@
+@import url(../../../../assets/consts.scss);
+
+
+$primary: #46EC13;
+$secondary: #A855F7;
+$background-light: #F6F8F6;
+$background-dark: #0E120D;
+$surface-dark: #161E14;
+
+.header {
+  font-family: 'Inter', sans-serif;
+  
+  width: 100%;
+  height: 80px;
+  background-color: var(--bg-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  .headerMain {
+    .hameburger{
+      display: none;
+    }
+    color: var( --text-color);
+    width: 90%;
+    height: 80%;
+    // border: 0.3px rgb(36, 35, 35) solid;
+    box-shadow: var(--headcolor);
+    background-color: var(--bg-color);
+    opacity: 90%;
+    border-radius: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+     gap: 2rem;
+   
+    .headerLeft {
+      //  color:#fff;
+      width: 200px;
+      height: 90%;
+      padding: 1rem;
+      display: flex;
+      gap: 0.5rem;
+      display: flex;
+      align-items: center;
+#OfflineBolt{
+  font-size: 30px;
+  color: #0e9e24;
+}
+      .navlogo {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+
+      }
+
+      .logoText {
+        font-size: 22px;
+        color: var( --text-color);
+        font-weight: 700;
+        //  opacity: 70%;
+      }
+    }
+
+    .headerMiddle {
+      //  color:#fff;
+      width: 200px;
+      height: 90%;
+      padding: 1rem;
+      display: flex;
+      gap: 2.8rem;
+      display: flex;
+      align-items: center;
+      font-size: 15px;
+    
+    }
+      .Features:hover{
+        transform: translateY(-2px);
+        opacity: 50%;
+      }  
+
+    .headerRight {
+      width: 200px;
+      height: 90%;
+      padding: 1rem;
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+      font-size: 15px;
+
+      span:hover {
+        transform: translateY(-2px);
+         opacity: 50%;
+      }
+
+      .getStarted {
+        width: 130px;
+        height: 40px;
+        background-color: var(--btnbg-color);
+        border-radius: 20px;
+        color: black;
+        border: none;
+      }
+
+      .getStarted:hover {
+        background: #0e9e24;
+        transform: translateY(-2px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        // transition: all 0.3s ease;
+        transition: transform 0.3s ease-out;
+
+      }
+
+    }
+  }
+}
+
+@media(max-width:768px) {
+
+  .header{
+    height: auto;
+    // margin-bottom: 7rem;
+    .headerMain{
+      height: auto;
+      .hameburger{
+        display: block;
+        margin-right: 2rem;
+      }
+       .headerRight{
+          display: none;
+          &.active{
+            height: auto;
+            // background-color: #0e9e24;
+            display: flex;
+              top:190px;
+              width: 85%;
+              flex-direction: column;
+              justify-content: center;
+              align-items: center;
+        //  width: 100%;
+        // margin-bottom: 9rem;
+         position: absolute;
+          }
+          
+        }
+      .headerMiddle{
+        display: none;
+        
+        &.active{
+            display: flex;
+            position: absolute;
+            // flex-direction: column;
+            top:90px;
+            // width: 100%;
+           
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 85%;
+      // background-color: red;
+      gap: 1rem;
+      // background-color: #0e9e24;
+      height: auto;
+      .Features{
+        display: flex;
+        gap: 1rem;
+        // background-color: red;
+      }
+          
+        }
+       
+      }
+
+    }
+  }
+}
+
+@media(max-width:576px) {
+  .header {
+    width: 100%;
+    justify-content: center;
+    // align-items: center;
+    gap: 0.4rem;
+    .headerMain {
+          // width: 90%;
+      .headerLeft {
+        .logoText {
+          font-size: 13px;
+        }
+        
+      }
+
+      .headerMiddle {
+        // background-color: red;
+        justify-content: center;
+        gap: 0.8rem;
+        font-size: 13px;
+      }
+
+      .headerRight {
+        font-size: 13px;
+
+        .getStarted {
+          width: 90px;
+          height: 30px;
+          font-size: 13px;
+        }
+      }
+    }
+  }
+}
